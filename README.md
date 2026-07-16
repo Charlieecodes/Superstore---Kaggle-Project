@@ -1,6 +1,7 @@
 # Superstore---Kaggle-Project
 
-Summary
+**Summary
+
 What I did:
 
 -Loaded Superstore data from kaggle (9994 customers, 25 columns).
@@ -12,9 +13,9 @@ What I did:
 -Applied Linear Regression model and review the r2_score and rmse.
 -Applied Random forest regressor model and used feature importance to identify which feature impacted most.
 
-Key finding: In EDA
+Key finding: 
 
-In Discount segment, above 20% discount affects the Profit Margin. In Sub-category segment, Office supplies underperforms the most. In Sub-category segment, Top 2 underperformers are Binders and Appliances, but Appliances are not affected by discount.
+In EDA: In Discount segment, above 20% discount affects the Profit Margin. In Sub-category segment, Office supplies underperforms the most. In Sub-category segment, Top 2 underperformers are Binders and Appliances, but Appliances are not affected by discount.
 
 In Stats: Used Normaltest to identify the data is normal data. Used Pearsonr to identify Discount and profit margin (r=-0.798, p=0.0000) are having a strong negative relationship.
 
